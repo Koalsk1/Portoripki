@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookStore - Toko Buku Online</title>
+    <link rel="stylesheet" href="bookstore.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="portofolio-main.html" class="logo-link">
+                    <span class="logo-text">BookStore</span>
+                </a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#products" class="nav-link">Buku</a></li>
+                <li><a href="#categories" class="nav-link">Kategori</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="portofolio-main.html" class="nav-link">Portfolio</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle" id="searchToggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Search Bar -->
+        <div class="search-bar" id="searchBar">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Cari buku...">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Temukan Buku Impian Anda</h1>
+            <p class="hero-subtitle">Koleksi lengkap buku berkualitas dengan harga terbaik</p>
+            <a href="#products" class="btn btn-primary">
+                <span>Jelajahi Koleksi</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kategori</span>
+                <h2 class="section-title">Jelajahi Berdasarkan Kategori</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="fiksi">
+                    <div class="category-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Fiksi</h3>
+                    <p>Novel & Cerita</p>
+                </div>
+                <div class="category-card" data-category="non-fiksi">
+                    <div class="category-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Non-Fiksi</h3>
+                    <p>Biografi & Sejarah</p>
+                </div>
+                <div class="category-card" data-category="pendidikan">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Pendidikan</h3>
+                    <p>Buku Pelajaran</p>
+                </div>
+                <div class="category-card" data-category="bisnis">
+                    <div class="category-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Bisnis</h3>
+                    <p>Manajemen & Ekonomi</p>
+                </div>
+                <div class="category-card" data-category="teknologi">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Teknologi</h3>
+                    <p>Programming & IT</p>
+                </div>
+                <div class="category-card" data-category="self-help">
+                    <div class="category-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Pengembangan Diri</h3>
+                    <p>Motivasi & Inspirasi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Produk</span>
+                <h2 class="section-title">Buku Terpopuler</h2>
+            </div>
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="fiksi">Fiksi</button>
+                <button class="filter-btn" data-filter="non-fiksi">Non-Fiksi</button>
+                <button class="filter-btn" data-filter="pendidikan">Pendidikan</button>
+                <button class="filter-btn" data-filter="bisnis">Bisnis</button>
+                <button class="filter-btn" data-filter="teknologi">Teknologi</button>
+                <button class="filter-btn" data-filter="self-help">Pengembangan Diri</button>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tentang Kami</span>
+                <h2 class="section-title">BookStore</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Misi Kami</h3>
+                    <p>
+                        BookStore adalah toko buku online yang berkomitmen untuk menyediakan 
+                        koleksi buku berkualitas dengan harga terjangkau. Kami percaya bahwa 
+                        membaca adalah jendela dunia dan setiap orang berhak mendapatkan akses 
+                        ke pengetahuan.
+                    </p>
+                    <p>
+                        Dengan ribuan judul buku dari berbagai kategori, kami hadir untuk 
+                        memenuhi kebutuhan literasi Anda. Dari novel fiksi hingga buku teknis, 
+                        semua tersedia di sini.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Pengiriman Cepat</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Garansi Kualitas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-headset"></i>
+                            <span>Customer Service 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Keranjang Anda kosong</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price" id="cartTotal">Rp 0</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+                <span>Checkout</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>BookStore</h4>
+                    <p>Toko buku online terpercaya dengan koleksi lengkap dan harga terbaik.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Link Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#categories">Kategori</a></li>
+                        <li><a href="portofolio-main.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@bookstore.com</li>
+                        <li><i class="fas fa-phone"></i> +62 882 9755 2515</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BookStore. Dibuat dengan <i class="fas fa-heart"></i> oleh <a href="portofolio-main.html">Rifki Allathif</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="bookstore.js"></script>
+</body>
+</html>
+
